@@ -1,0 +1,13 @@
+g,Om,R_max,D_hist,theta_R,theta_hist,verdict
+0.2,0.5,0.011371,0.030606,0.001000,0.105740,COLLAPSE(b)[history-functional]
+0.4,0.5,0.033484,0.007243,0.001000,0.105740,COLLAPSE(b)[history-functional]
+0.6,0.5,0.051768,0.000828,0.001000,0.105740,COLLAPSE(b)[history-functional]
+0.2,1.0,0.009672,0.035093,0.001000,0.105740,COLLAPSE(b)[history-functional]
+0.4,1.0,0.033845,0.011315,0.001000,0.105740,COLLAPSE(b)[history-functional]
+0.6,1.0,0.060776,0.003024,0.001000,0.105740,COLLAPSE(b)[history-functional]
+0.2,2.0,0.023577,0.044830,0.001000,0.105740,COLLAPSE(b)[history-functional]
+0.4,2.0,0.072399,0.022664,0.001000,0.105740,COLLAPSE(b)[history-functional]
+0.6,2.0,0.107176,0.013326,0.001000,0.105740,COLLAPSE(b)[history-functional]
+0.2,4.0,0.041941,0.056460,0.001000,0.105740,COLLAPSE(b)[history-functional]
+0.4,4.0,0.137311,0.032760,0.001000,0.105740,COLLAPSE(b)[history-functional]
+0.6,4.0,0.222502,0.021770,0.001000,0.105740,COLLAPSE(b)[history-functional]

@@ -1,0 +1,132 @@
+{
+  "phase": "VIII N=14 campaign (record-only)",
+  "theta_R": 0.001,
+  "theta_hist": 0.1057397467229234,
+  "Rnoise": 4.509645529777272e-07,
+  "Dh0": 0.10573636446897527,
+  "cells": [
+    {
+      "g": 0.2,
+      "Om": 0.5,
+      "R_max": 0.011371083329023104,
+      "D_hist": 0.030605887715201785,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    },
+    {
+      "g": 0.4,
+      "Om": 0.5,
+      "R_max": 0.033483698699309616,
+      "D_hist": 0.00724305106776324,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    },
+    {
+      "g": 0.6,
+      "Om": 0.5,
+      "R_max": 0.051767715636269224,
+      "D_hist": 0.0008283561896943181,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    },
+    {
+      "g": 0.2,
+      "Om": 1.0,
+      "R_max": 0.009672230208021753,
+      "D_hist": 0.03509254648292298,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    },
+    {
+      "g": 0.4,
+      "Om": 1.0,
+      "R_max": 0.03384503159170596,
+      "D_hist": 0.011314955476605687,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    },
+    {
+      "g": 0.6,
+      "Om": 1.0,
+      "R_max": 0.060775524547610815,
+      "D_hist": 0.00302396044448644,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    },
+    {
+      "g": 0.2,
+      "Om": 2.0,
+      "R_max": 0.023576933669976693,
+      "D_hist": 0.044830210504937074,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    },
+    {
+      "g": 0.4,
+      "Om": 2.0,
+      "R_max": 0.07239859852896213,
+      "D_hist": 0.022664422144422464,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    },
+    {
+      "g": 0.6,
+      "Om": 2.0,
+      "R_max": 0.1071760736418694,
+      "D_hist": 0.013325587996110222,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    },
+    {
+      "g": 0.2,
+      "Om": 4.0,
+      "R_max": 0.04194061815471721,
+      "D_hist": 0.056459812443511004,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    },
+    {
+      "g": 0.4,
+      "Om": 4.0,
+      "R_max": 0.13731115905707597,
+      "D_hist": 0.03276022140175594,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    },
+    {
+      "g": 0.6,
+      "Om": 4.0,
+      "R_max": 0.2225022963404959,
+      "D_hist": 0.021769772527183817,
+      "theta_R": 0.001,
+      "theta_hist": 0.1057397467229234,
+      "verdict": "COLLAPSE(b)[history-functional]"
+    }
+  ],
+  "finite_size_vs_N10": {
+    "g0.2_Om1.0": {
+      "N10": null,
+      "NN": 0.03509254648292298
+    },
+    "g0.4_Om1.0": {
+      "N10": 0.011119880370514257,
+      "NN": 0.011314955476605687
+    },
+    "g0.6_Om1.0": {
+      "N10": null,
+      "NN": 0.00302396044448644
+    }
+  },
+  "phase_verdict": "COLLAPSE(b): record classicalizable / history functional (grade (ii) holds)"
+}
